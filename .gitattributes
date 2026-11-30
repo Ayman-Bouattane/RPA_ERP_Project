@@ -1,0 +1,4 @@
+* text=auto
+*.xaml text eol=crlf
+*.csv text eol=lf
+*.sh text eol=lf
