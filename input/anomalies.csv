@@ -1,0 +1,7 @@
+ref_devis;client;date_devis;etat;produit;quantite;prix_unitaire
+A01;Maroc Tech;2026-11-27;brouillon;Clavier;;25
+A02;Sahara Foods;2026-11-27;brouillon;Souris;abc;15
+A03;Nord Logistique;2026-11-27;brouillon;Webcam HD;2;60
+A04;Client Fantome;2026-11-28;brouillon;Clavier;1;25
+A05;Atlantic Bureau;2026-11-28;brouillon;Ecran 24 pouces;-3;150
+D01;Atlas Retail;2026-10-05;confirme;Ordinateur portable;10;800

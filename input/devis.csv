@@ -1,0 +1,31 @@
+ref_devis;client;date_devis;etat;produit;quantite;prix_unitaire
+D01;Atlas Retail;2026-10-05;confirme;Ordinateur portable;10;800
+D01;Atlas Retail;2026-10-05;confirme;Ecran 24 pouces;10;150
+D02;Maroc Tech;2026-10-07;confirme;Clavier;20;25
+D03;Sahara Foods;2026-10-09;brouillon;Imprimante;4;120
+D03;Sahara Foods;2026-10-09;brouillon;Souris;10;15
+D04;Nord Logistique;2026-10-12;confirme;Ecran 24 pouces;8;150
+D05;Atlantic Bureau;2026-10-14;confirme;Ordinateur portable;5;800
+D05;Atlantic Bureau;2026-10-14;confirme;Clavier;5;25
+D06;Atlas Retail;2026-10-18;brouillon;Souris;30;15
+D07;Maroc Tech;2026-10-21;confirme;Ordinateur portable;3;800
+D07;Maroc Tech;2026-10-21;confirme;Imprimante;2;120
+D08;Sahara Foods;2026-10-24;confirme;Ecran 24 pouces;6;150
+D09;Nord Logistique;2026-10-27;brouillon;Clavier;10;25
+D09;Nord Logistique;2026-10-27;brouillon;Souris;10;15
+D10;Atlantic Bureau;2026-10-30;confirme;Imprimante;3;120
+D11;Atlas Retail;2026-11-03;confirme;Ordinateur portable;6;800
+D11;Atlas Retail;2026-11-03;confirme;Ecran 24 pouces;6;150
+D12;Maroc Tech;2026-11-05;brouillon;Ecran 24 pouces;4;150
+D13;Sahara Foods;2026-11-08;confirme;Ordinateur portable;2;800
+D13;Sahara Foods;2026-11-08;confirme;Clavier;2;25
+D14;Nord Logistique;2026-11-10;confirme;Imprimante;5;120
+D15;Atlantic Bureau;2026-11-12;brouillon;Ecran 24 pouces;3;150
+D15;Atlantic Bureau;2026-11-12;brouillon;Souris;6;15
+D16;Atlas Retail;2026-11-15;confirme;Clavier;15;25
+D17;Maroc Tech;2026-11-18;confirme;Ordinateur portable;4;800
+D17;Maroc Tech;2026-11-18;confirme;Souris;8;15
+D18;Sahara Foods;2026-11-20;brouillon;Imprimante;6;120
+D19;Nord Logistique;2026-11-23;confirme;Ordinateur portable;2;800
+D19;Nord Logistique;2026-11-23;confirme;Ecran 24 pouces;2;150
+D20;Atlantic Bureau;2026-11-26;confirme;Souris;20;15
