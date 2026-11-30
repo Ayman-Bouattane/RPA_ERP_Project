@@ -1,0 +1,20 @@
+# Secrets
+.env
+*.secret
+Config_local.xlsx
+
+# UiPath
+.local/
+.objects/
+.screenshots/
+.settings/
+Output/
+
+# Odoo / Docker
+odoo/data/
+odoo/postgres-data/
+
+# Système
+.DS_Store
+Thumbs.db
+~$*
